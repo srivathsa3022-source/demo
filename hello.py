@@ -1,1 +1,1 @@
-print("Hello KSIT Git workshop") 
+print("Hello KSit gay workshop") 
